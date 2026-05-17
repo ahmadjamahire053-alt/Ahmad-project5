@@ -1,0 +1,52 @@
+body{
+    background-color: #000000;
+}
+.card{
+    background-color: #6d666628;
+    margin: 50px auto;
+    width: 300px;
+    height: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+img{
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+    border: solid #ffffff;
+    margin-left: 110px;
+
+}
+.card_name{
+    color: #ffffff;
+    font-size: 10px;
+    text-align: center;
+}
+.text{
+    color: #dcf30a;
+    text-align: center;
+    text-transform: capitalize;
+}
+.text2{
+    color: #ffffff;
+    text-align: center;
+}
+.button1 , .button2 , 
+.button3 , .button4 , .button5{
+    width: 250px;
+    height: 40px;
+    text-align: center;
+    margin: 5px;
+    padding-left: 20px;
+}
+button{
+    width: 100%;
+    height: 30px;
+    background-color: #80808041;
+    color: #ffffff;
+    border-radius: 5px;
+    font-size: 15px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+    border: #80808041 solid;
+}
